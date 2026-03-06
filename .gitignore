@@ -1,0 +1,6 @@
+.env
+chroma_db/
+outputs/
+__pycache__/
+*.pyc
+.venv/
